@@ -6,7 +6,12 @@
   ],
   "packageRules": [
     {
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "pin",
+        "digest"
+      ],
       "automerge": true
     },
     {
@@ -16,6 +21,16 @@
       "matchPackageNames": [
         "*"
       ]
+    },
+    {
+      "description": "Review Node toolchain releases whose index dates can precede publication",
+      "matchManagers": [
+        "mise"
+      ],
+      "matchPackageNames": [
+        "node"
+      ],
+      "automerge": false
     },
     {
       "extends": [
