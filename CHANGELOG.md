@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.4](https://github.com/damacus/check-chef-metadata-action/compare/v3.0.3...v3.0.4) (2026-12-23)
+
+
+### Bug Fixes
+
+* gate Renovate automerge on age and CI ([ed2b7a1](https://github.com/damacus/check-chef-metadata-action/commit/ed2b7a1f422bd3400f6e067ed2d5f8f70255dc2a))
+
 ## [3.0.3](https://github.com/damacus/check-chef-metadata-action/compare/v3.0.2...v3.0.3) (2026-06-08)
 
 
